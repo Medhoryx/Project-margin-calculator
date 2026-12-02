@@ -1,30 +1,81 @@
 # Medhoryx Project Margin Calculator
 
-Free, offline project pricing calculator for freelancers and independent software professionals. Estimate cost, contingency, target quote, profit and margin without creating an account.
+**A free, offline project pricing and profit margin calculator for freelancers, developers, consultants and small businesses.** Estimate the cost of a project, choose a target profit margin and check whether a proposed client quote will cover your costs.
 
-## Quick start
-1. Download this repository (Code → Download ZIP).
+[Download v1.0.0 (ZIP)](https://github.com/Medhoryx/Project-margin-calculator/archive/refs/tags/v1.0.0.zip) · [Release notes](https://github.com/Medhoryx/Project-margin-calculator/releases/tag/v1.0.0) · [Report a bug or suggest an improvement](https://github.com/Medhoryx/Project-margin-calculator/issues/new/choose)
+
+Free • MIT licensed • No account • No installation • No dependencies
+
+## What can you calculate?
+
+- Total project cost, including estimated labor, additional costs and contingency.
+- Recommended minimum client quote based on your target profit margin.
+- Expected profit and actual margin at a proposed client quote.
+- Printable estimates in USD, INR, EUR or GBP formatting.
+
+## Get started in under a minute
+
+1. [Download the stable version](https://github.com/Medhoryx/Project-margin-calculator/archive/refs/tags/v1.0.0.zip).
 2. Extract the ZIP and open `index.html` in a current browser.
-3. Replace the example inputs with your own estimates. Optionally enter a proposed quote to compare actual margin with your target.
-4. Print the estimate if needed.
+3. Enter estimated hours, your internal hourly cost, other costs, contingency and target margin.
+4. Optionally enter a proposed client quote to see the resulting profit and margin. Use **Print estimate** to print or save via your browser's PDF option.
 
-No installation, network calls, dependencies, accounts or persistent storage. Currency selection only changes formatting. The optional product link opens Gumroad separately. Do not enter confidential data on external sites.
+You can use the calculator offline after downloading it. Currency selection changes display formatting only; it does not convert exchange rates.
 
-## Formula
+## Worked example: a freelance software project
+
+| Input | Example |
+|---|---:|
+| Estimated hours | 40 |
+| Internal hourly cost | $25 |
+| Other project costs | $100 |
+| Contingency | 10% |
+| Target profit margin | 30% |
+
+| Result | Amount |
+|---|---:|
+| Estimated total cost | $1,210.00 |
+| Recommended minimum quote | $1,728.58 |
+| Expected profit at recommended quote | $518.58 |
+| Expected margin | 30.00% (rounded) |
+
+If the client offers $1,500 instead, the estimated profit falls to $290 and the margin to 19.33%. This is why checking margin before agreeing to a quote matters.
+
+## Free calculator vs. Tech Business OS Pro
+
+The free calculator is a complete standalone pricing utility. If you need to manage multiple projects and day-to-day business records, our separate paid product may be useful.
+
+| Capability | Free calculator | Tech Business OS Pro |
+|---|---|---|
+| Project cost and pricing estimates | Yes | Yes |
+| Client and project records | — | Yes |
+| Expense and payment tracking | — | Yes |
+| Cash-flow and receivables views | — | Yes |
+| Data imports and backup exports | — | Yes |
+| Price | Free | $9.99 one-time at time of writing |
+
+[Explore Tech Business OS Pro on Gumroad](https://balajibusiness1.gumroad.com/l/rymqdi?utm_source=github&utm_medium=referral&utm_campaign=margin_calculator&utm_content=readme) — a separate local-first desktop-browser application for one operator, with its own single-user licence. No live cloud sync or team collaboration. Check the listing for current pricing, compatibility and limitations.
+
+## How the calculator works
+
 - Base cost = hours × internal hourly cost + other costs
 - Estimated cost = base cost × (1 + contingency / 100)
 - Target quote = estimated cost / (1 − target margin / 100), rounded up to two decimal places
 - Profit = evaluated quote − estimated cost
-- Margin = profit / evaluated quote × 100 (undefined when quote is zero)
+- Margin = profit / evaluated quote × 100 (undefined when the quote is zero)
 
-Example: 40 hours at $25, $100 other costs, 10% contingency and 30% target margin → estimated cost $1,210, recommended quote $1,728.58.
+Profit margin is a percentage of revenue, not a markup on costs. This is a planning aid, not accounting or tax advice. Estimates exclude taxes and fees unless you include them in your costs. Verify figures before agreeing to a commercial quote.
 
-Planning aid only; estimates exclude tax and fees unless explicitly included. Not accounting or tax advice.
+## Privacy and limitations
 
-## Need more than pricing estimates?
-[Tech Business OS Pro](https://balajibusiness1.gumroad.com/l/rymqdi?utm_source=github&utm_medium=referral&utm_campaign=margin_calculator) provides client, project, expense and payment tracking, pricing scenarios and cash-flow views. Sold separately under its own single-user license. No premium source code is included here.
+The calculator itself has no network calls, account, analytics or persistent storage. Entered values are not transmitted. The optional Gumroad link opens an external website separately. The calculator does not save projects between sessions; print your estimate if you need a record. Avoid sharing confidential client information in public issues.
+
+## Feedback and contributions
+
+Found an issue or have a useful idea? [Open a GitHub issue](https://github.com/Medhoryx/Project-margin-calculator/issues/new/choose) with fictional example inputs and your browser version. If the tool helps you, consider starring the repository or sharing it with someone who needs to price a project.
 
 ## License
-MIT, for this free calculator only. See LICENSE. The premium application is not covered by this license.
 
-Medhoryx — Intelligence. Evolved.
+[MIT](LICENSE), for this free calculator only. Tech Business OS Pro is sold separately and is not covered by this license. No premium source code is included in this repository.
+
+**Medhoryx — Intelligence. Evolved.**
